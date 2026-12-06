@@ -1,0 +1,191 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.5;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 3rem;
+    border-bottom: 1px solid #f0f0f0;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo img {
+    height: 70px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #666666;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.criar-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 3rem;
+    padding: 4rem 3rem;
+    max-width: 1280px;
+    margin: 0 auto;
+    min-height: calc(100vh - 95px);
+}
+
+.criar-content {
+    flex: 1;
+    max-width: 600px;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 1rem;
+    color: #999999;
+    padding-left: 1rem;
+    border-left: 3px solid #cccccc;
+    margin-bottom: 1.5rem;
+}
+
+.criar-container h1 {
+    font-size: 3.2rem;
+    line-height: 1.15;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 2.5rem;
+    letter-spacing: -0.5px;
+}
+
+.instrucao {
+    font-size: 1.1rem;
+    color: #666666;
+    line-height: 1.7;
+    text-align: center;
+    max-width: 520px;
+    margin: 0 auto;
+}
+
+.email-link {
+    color: #000000;
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid #000000;
+    transition: color 0.2s ease;
+}
+
+.email-link:hover {
+    color: #333333;
+    border-bottom-color: #333333;
+}
+
+/* IMAGEM */
+.criar-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.criar-image img {
+    max-width: 100%;
+    width: 520px;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .navbar {
+        padding: 1rem 1.5rem;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 95px;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        padding: 1.5rem;
+        gap: 1.2rem;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .criar-container {
+        flex-direction: column;
+        padding: 2.5rem 1.5rem;
+        text-align: center;
+    }
+
+    .criar-content {
+        max-width: 100%;
+    }
+
+    .criar-container h1 {
+        font-size: 2.2rem;
+    }
+
+    .instrucao {
+        text-align: center;
+    }
+
+    .criar-image {
+        justify-content: center;
+    }
+
+    .criar-image img {
+        width: 100%;
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 480px) {
+    .criar-container h1 {
+        font-size: 1.7rem;
+    }
+
+    .instrucao {
+        font-size: 1rem;
+    }
+}
