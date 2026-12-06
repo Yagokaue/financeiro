@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Histórico Financeiro - Yago Kauê Financial Group</title>
+    <link rel="stylesheet" href="css/Histórico.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">
+            <a href="inicio.html">
+                <img src="Imagens/Logo.png" alt="Yago Kauê Financial Group">
+            </a>
+        </div>
+        <nav class="nav-links">
+            <a href="ComoUsar.html">Como usar</a>
+            <a href="Dicas.html">Dicas</a>
+            <a href="SobreYago.html">Sobre Yago</a>
+            <a href="CalculadoraeHistórico.html">Calculadora e histórico</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="history-container">
+        
+        <!-- HEADER DA PÁGINA -->
+        <div class="page-header">
+            <h2 class="page-title">Minhas Finanças</h2>
+            <div class="month-selector">
+                <span id="currentMonthDisplay">Dezembro 2023</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </div>
+        </div>
+
+        <div class="dashboard-grid">
+            
+            <!-- COLUNA ESQUERDA: RESUMO -->
+            <section class="summary-card">
+                <h3>Resumo Financeiro</h3>
+                
+                <div class="summary-row">
+                    <span class="label">Salário:</span>
+                    <span class="value bold" id="displaySalary">R$ 0,00</span>
+                </div>
+
+                <div class="summary-row">
+                    <span class="label">Total Gasto:</span>
+                    <span class="value" id="displayExpenses">R$ 0,00</span>
+                </div>
+
+                <div class="summary-row highlight">
+                    <span class="label">Saldo Restante:</span>
+                    <span class="value bold large" id="displayBalance">R$ 0,00</span>
+                </div>
+
+                <div class="progress-container">
+                    <div class="progress-bar" id="progressBar"></div>
+                </div>
+
+                <a href="Inserir.html" class="details-link">Ver detalhes completos →</a>
+            </section>
+
+            <!-- COLUNA DIREITA: TABELA -->
+            <section class="table-card">
+                <h3>Histórico de Compras</h3>
+                
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>DATA</th>
+                            <th>DESCRIÇÃO</th>
+                            <th>CATEGORIA</th>
+                            <th class="text-right">VALOR</th>
+                        </tr>
+                    </thead>
+                    <tbody id="transactionsTableBody">
+                        <!-- Linhas inseridas via JS -->
+                    </tbody>
+                </table>
+
+                <div class="pagination-info" id="paginationInfo">
+                    Mostrando 0 transações
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <script type="module" src="js/Histórico.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entrar - Yago Kauê Financial Group</title>
+    <link rel="stylesheet" href="css/Login.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            <a href="inicio.html">
+                <img src="Imagens/Logo.png" alt="Yago Kauê Financial Group">
+            </a>
+        </div>
+        <nav class="nav-links">
+            <a href="ComoUsar.html">Como usar</a>
+            <a href="Dicas.html">Dicas</a>
+            <a href="SobreYago.html">Sobre Yago</a>
+            <a href="CalculadoraeHistórico.html">Calculadora e histórico</a>
+        </nav>
+        <button class="menu-toggle" aria-label="Abrir menu">☰</button>
+    </header>
+
+    <main class="login-container">
+        <div class="login-card">
+            <span class="tag">Financeiro</span>
+            <h1>Bem-vindo de volta</h1>
+            <p class="subtitulo">Insira suas credenciais para acessar sua conta</p>
+
+            <form id="loginForm" novalidate>
+                
+                <!-- ✅ NOVO CAMPO DE EMAIL -->
+                <div class="input-group">
+                    <label for="email">E-mail</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        placeholder="seu@email.com" 
+                        required
+                        autocomplete="email"
+                        value="yago.martins.dev@gmail.com"
+                    >
+                </div>
+
+                <div class="input-group">
+                    <label for="senha">Senha</label>
+                    <div class="input-wrapper">
+                        <input 
+                            type="password" 
+                            id="senha" 
+                            placeholder="Digite sua senha" 
+                            required
+                            autocomplete="current-password"
+                        >
+                        <button type="button" id="toggleSenha" aria-label="Mostrar senha">
+                            👁️
+                        </button>
+                    </div>
+                </div>
+
+                <div class="mensagem" id="mensagem" aria-live="polite"></div>
+
+                <button type="submit" class="btn-entrar" id="btnEntrar">
+                    Entrar
+                </button>
+            </form>
+
+            <a href="inicio.html" class="voltar-link">← Voltar para o início</a>
+        </div>
+    </main>
+
+    <script type="module" src="js/Login.js"></script>
+</body>
+</html>

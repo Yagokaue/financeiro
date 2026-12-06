@@ -1,0 +1,85 @@
+/* RESET & BASE */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, Helvetica, sans-serif; background: #ffffff; color: #000; min-height: 100vh; display: flex; flex-direction: column; }
+
+/* NAVBAR (Padrão do projeto) */
+.navbar { display: flex; align-items: center; justify-content: space-between; padding: 1.2rem 3rem; border-bottom: 1px solid #f0f0f0; background: #fff; position: sticky; top: 0; z-index: 100; }
+.logo img { height: 70px; width: auto; }
+.nav-links { display: flex; gap: 2.5rem; }
+.nav-links a { text-decoration: none; color: #000; font-size: 1rem; transition: color 0.2s; }
+.nav-links a:hover { color: #666; }
+.nav-links a.ativo { font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.menu-toggle { display: none; background: none; border: none; font-size: 1.5rem; cursor: pointer; }
+
+/* LAYOUT PRINCIPAL */
+.infos-container { max-width: 1280px; margin: 0 auto; padding: 2rem 3rem; flex: 1; width: 100%; }
+.page-title { font-size: 1.5rem; font-weight: 700; margin-bottom: 2rem; }
+
+.grid-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr 1.5fr; /* Salário menor, formulários maiores */
+    gap: 2rem;
+    align-items: start;
+}
+
+/* CARDS E FORMULÁRIOS */
+.card { background: #fff; padding: 1.5rem; border-radius: 8px; }
+.card h3 { font-size: 1.1rem; margin-bottom: 1.2rem; font-weight: 700; }
+
+.form-row { margin-bottom: 1rem; }
+.form-row.full { width: 100%; }
+.form-row.split { display: flex; gap: 1rem; }
+.form-row.split > div { flex: 1; }
+
+label { display: block; font-size: 0.85rem; color: #666; margin-bottom: 0.4rem; }
+input, select { width: 100%; padding: 0.8rem; border: 1px solid #e0e0e0; border-radius: 6px; font-size: 1rem; font-family: inherit; outline: none; transition: border-color 0.2s; }
+input:focus, select:focus { border-color: #000; }
+
+/* BOTÕES ESPECÍFICOS */
+.btn-confirm { width: 100%; padding: 1rem; background: #2e7d32; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 1rem; transition: opacity 0.2s; }
+.btn-confirm:hover { opacity: 0.9; }
+
+.btn-add-expense { width: 100%; padding: 1rem; background: #1565c0; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 1rem; margin-top: 0.5rem; }
+.btn-add-expense:hover { background: #0d47a1; }
+
+.btn-add-bill { width: 100%; padding: 1rem; background: #bf360c; color: #fff; border: none; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 1rem; margin-top: 0.5rem; }
+.btn-add-bill:hover { background: #870000; }
+
+/* LISTAS DE TRANSAÇÕES */
+.list-section { margin-top: 2rem; border-top: 1px solid #f0f0f0; padding-top: 1.5rem; }
+.list-section h4 { font-size: 1rem; margin-bottom: 1rem; color: #333; }
+.transaction-list { list-style: none; }
+.transaction-item { display: flex; align-items: center; justify-content: space-between; padding: 0.8rem 0; border-bottom: 1px solid #f9f9f9; }
+.transaction-item:last-child { border-bottom: none; }
+
+.item-info { display: flex; align-items: center; gap: 0.8rem; }
+.icon-circle { width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 0.8rem; flex-shrink: 0; }
+.icon-green { background: #2e7d32; } /* Compras */
+.icon-orange { background: #bf360c; } /* Contas */
+
+.item-details { display: flex; flex-direction: column; }
+.item-name { font-weight: 600; font-size: 0.95rem; }
+.item-cat { font-size: 0.8rem; color: #666; }
+
+.item-values { text-align: right; display: flex; flex-direction: column; align-items: flex-end; gap: 0.2rem; }
+.item-price { font-weight: 700; font-size: 0.95rem; }
+.item-date { font-size: 0.75rem; color: #888; }
+
+.badge-due { background: #fff3cd; color: #856404; padding: 0.2rem 0.6rem; border-radius: 4px; font-size: 0.75rem; font-weight: 600; margin-top: 0.2rem; }
+
+/* RESPONSIVO */
+@media (max-width: 1024px) {
+    .grid-layout { grid-template-columns: 1fr 1fr; }
+    .salary-card { grid-column: 1 / -1; max-width: 400px; }
+}
+
+@media (max-width: 768px) {
+    .navbar { padding: 1rem 1.5rem; }
+    .nav-links { display: none; position: absolute; top: 95px; left: 0; right: 0; background: #fff; flex-direction: column; padding: 1.5rem; gap: 1rem; border-bottom: 1px solid #f0f0f0; }
+    .nav-links.active { display: flex; }
+    .menu-toggle { display: block; }
+    
+    .infos-container { padding: 1.5rem; }
+    .grid-layout { grid-template-columns: 1fr; }
+    .salary-card { max-width: 100%; }
+}

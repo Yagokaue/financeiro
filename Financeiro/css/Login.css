@@ -1,0 +1,254 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+    line-height: 1.5;
+}
+
+/* NAVBAR (mesma das outras páginas) */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1.2rem 3rem;
+    border-bottom: 1px solid #f0f0f0;
+    background: #ffffff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo img {
+    height: 70px;
+    width: auto;
+}
+
+.nav-links {
+    display: flex;
+    gap: 2.5rem;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #000000;
+    font-size: 1rem;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #666666;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+/* LOGIN CONTAINER */
+.login-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: calc(100vh - 95px);
+    padding: 2rem 1.5rem;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 460px;
+    text-align: center;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 1rem;
+    color: #999999;
+    padding-left: 1rem;
+    border-left: 3px solid #cccccc;
+    margin-bottom: 1.5rem;
+}
+
+.login-card h1 {
+    font-size: 2.8rem;
+    font-weight: 400;
+    color: #000000;
+    margin-bottom: 0.8rem;
+    letter-spacing: -0.5px;
+}
+
+.subtitulo {
+    font-size: 1rem;
+    color: #666666;
+    margin-bottom: 2.5rem;
+}
+
+/* FORMULÁRIO */
+.input-group {
+    text-align: left;
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.9rem;
+    color: #666666;
+    margin-bottom: 0.5rem;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper input {
+    width: 100%;
+    padding: 1rem 3rem 1rem 1rem;
+    font-size: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #000000;
+    font-family: inherit;
+    transition: border-color 0.2s ease;
+}
+
+.input-wrapper input:focus {
+    outline: none;
+    border-color: #000000;
+}
+
+.input-wrapper input::placeholder {
+    color: #aaaaaa;
+}
+
+#toggleSenha {
+    position: absolute;
+    right: 1rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.2rem;
+    padding: 0;
+    opacity: 0.6;
+    transition: opacity 0.2s ease;
+}
+
+#toggleSenha:hover {
+    opacity: 1;
+}
+
+/* MENSAGEM DE FEEDBACK */
+.mensagem {
+    min-height: 1.2rem;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+    text-align: left;
+}
+
+.mensagem.erro {
+    color: #d32f2f;
+}
+
+.mensagem.sucesso {
+    color: #2e7d32;
+}
+
+/* BOTÃO */
+.btn-entrar {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    font-weight: 600;
+    border: 2px solid #000000;
+    border-radius: 50px;
+    background: #000000;
+    color: #ffffff;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    font-family: inherit;
+    margin-bottom: 1.5rem;
+}
+
+.btn-entrar:hover:not(:disabled) {
+    background: #ffffff;
+    color: #000000;
+}
+
+.btn-entrar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* VOLTAR */
+.voltar-link {
+    display: inline-block;
+    color: #666666;
+    text-decoration: none;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.voltar-link:hover {
+    color: #000000;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .navbar {
+        padding: 1rem 1.5rem;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 95px;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        flex-direction: column;
+        padding: 1.5rem;
+        gap: 1.2rem;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+}
+
+@media (max-width: 480px) {
+    .login-card h1 {
+        font-size: 2rem;
+    }
+}
+.input-group input {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    border: 2px solid #e0e0e0;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #000000;
+    font-family: inherit;
+    transition: border-color 0.2s ease;
+}
+
+.input-group input:focus {
+    outline: none;
+    border-color: #000000;
+}
